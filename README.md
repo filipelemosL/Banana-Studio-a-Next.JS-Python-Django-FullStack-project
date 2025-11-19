@@ -1,0 +1,1 @@
+# Banana-Studio-a-Next.JS-Python-Django-FullStack-project
